@@ -1,0 +1,10 @@
+                   precision    recall  f1-score   support
+
+          Healing      0.652     0.500     0.566        30
+           Stable      0.442     0.613     0.514        31
+        Worsening      0.333     0.300     0.316        30
+Possibly_Infected      0.759     0.710     0.733        31
+
+         accuracy                          0.533       122
+        macro avg      0.546     0.531     0.532       122
+     weighted avg      0.547     0.533     0.534       122
